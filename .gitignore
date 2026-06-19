@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+organized/
+second_brain/*.db
+tidy.log

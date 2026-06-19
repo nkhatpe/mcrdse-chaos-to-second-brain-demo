@@ -1,0 +1,89 @@
+[
+  {
+    "original_path": "demo_messy_repo/draft_founder_email.txt",
+    "organized_path": "organized/docs/draft_founder_email.txt",
+    "category": "docs",
+    "tags": [
+      "ai_agent",
+      "content"
+    ],
+    "preview": "Draft: Hey Alex, week two is where the ritual starts to feel less like a product and more like a practice.",
+    "created_at": "2026-06-19T18:32:54.834387Z"
+  },
+  {
+    "original_path": "demo_messy_repo/customer_churn_notes.md",
+    "organized_path": "organized/docs/customer_churn_notes.md",
+    "category": "docs",
+    "tags": [
+      "customer"
+    ],
+    "preview": "# Churn notes Customers who do not reorder by day 45 may need education, support, or formula guidance.",
+    "created_at": "2026-06-19T18:32:54.837902Z"
+  },
+  {
+    "original_path": "demo_messy_repo/random_prompt_v2.txt",
+    "organized_path": "organized/prompts/random_prompt_v2.txt",
+    "category": "prompts",
+    "tags": [
+      "ai_agent"
+    ],
+    "preview": "Prompt: Write in the founder voice. Be direct, reflective, and avoid medical claims.",
+    "created_at": "2026-06-19T18:32:54.841634Z"
+  },
+  {
+    "original_path": "demo_messy_repo/mini_app.py",
+    "organized_path": "organized/src/mini_app.py",
+    "category": "src",
+    "tags": [
+      "ai_agent",
+      "automation"
+    ],
+    "preview": "def hello(): print('agent workflow placeholder') hello()",
+    "created_at": "2026-06-19T18:32:54.845674Z"
+  },
+  {
+    "original_path": "demo_messy_repo/orders_export.csv",
+    "organized_path": "organized/data/orders_export.csv",
+    "category": "data",
+    "tags": [
+      "customer",
+      "automation",
+      "data"
+    ],
+    "preview": "customer_id,product,order_total,is_subscription C001,MCRDSE Gummies,35,false C002,Focus Blend,72,true",
+    "created_at": "2026-06-19T18:32:54.853872Z"
+  },
+  {
+    "original_path": "demo_messy_repo/agent_memory.json",
+    "organized_path": "organized/prompts/agent_memory.json",
+    "category": "prompts",
+    "tags": [
+      "customer",
+      "ai_agent",
+      "data"
+    ],
+    "preview": "{\"memory_goal\": \"Track customer lifecycle state and retrieve prior context.\"}",
+    "created_at": "2026-06-19T18:32:54.856886Z"
+  },
+  {
+    "original_path": "demo_messy_repo/old_debug.log",
+    "organized_path": "organized/logs/old_debug.log",
+    "category": "logs",
+    "tags": [
+      "customer",
+      "content"
+    ],
+    "preview": "INFO: created nurture draft WARNING: missing lifecycle tag",
+    "created_at": "2026-06-19T18:32:54.860140Z"
+  },
+  {
+    "original_path": "demo_messy_repo/content_ideas.md",
+    "organized_path": "organized/docs/content_ideas.md",
+    "category": "docs",
+    "tags": [
+      "general"
+    ],
+    "preview": "# Content ideas - 90-day reset story - Why rest days matter - Beginner ritual guide",
+    "created_at": "2026-06-19T18:32:54.864550Z"
+  }
+]

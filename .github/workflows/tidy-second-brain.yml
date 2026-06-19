@@ -1,0 +1,38 @@
+name: Tidy Repo and Build Second Brain
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs daily at 13:17 UTC.
+    # Around 9:17 AM Eastern during daylight saving time.
+    - cron: "17 13 * * *"
+
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Reset messy demo repo
+        run: python tools/reset_demo.py
+
+      - name: Organize repo and build second brain
+        run: python tools/organize_repo.py --target demo_messy_repo
+
+      - name: Search second brain demo
+        run: python tools/search_brain.py customer
+
+      - name: Upload organized repo + second brain artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: organized-second-brain-output
+          path: |
+            organized/
+            second_brain/

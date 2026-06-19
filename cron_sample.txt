@@ -1,0 +1,7 @@
+# Example cron schedule for Linux/macOS
+# Runs cleanup every day at 9:00 AM
+
+0 9 * * * /usr/bin/python3 /path/to/mcrdse-chaos-to-second-brain-demo/tools/organize_repo.py --target /path/to/mcrdse-chaos-to-second-brain-demo/demo_messy_repo >> /path/to/mcrdse-chaos-to-second-brain-demo/tidy.log 2>&1
+
+# Alternative using wrapper script:
+0 9 * * * /path/to/mcrdse-chaos-to-second-brain-demo/tools/tidy_cron.sh >> /path/to/mcrdse-chaos-to-second-brain-demo/tidy.log 2>&1

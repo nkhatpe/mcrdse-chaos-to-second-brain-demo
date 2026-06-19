@@ -1,0 +1,3 @@
+customer_id,product,order_total,is_subscription
+C001,MCRDSE Gummies,35,false
+C002,Focus Blend,72,true
