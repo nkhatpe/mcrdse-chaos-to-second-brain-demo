@@ -1,4 +1,4 @@
-# MCRDSE Chaos-to-Second-Brain Demo
+# Chaos-to-Second-Brain Demo
 
 Created by Narendra Khatpe
 
